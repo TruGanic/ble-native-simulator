@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bluetooth icon simplified -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 L54,48 L42,36 L46,32 L54,40 L54,24 Z
+                          M54,84 L54,60 L42,72 L46,76 L54,68 L54,84 Z
+                          M54,24 L66,36 L54,48 L54,60 L66,72 L54,84 L50,84 L50,63 L40,73 L36,69 L50,55 L50,53 L36,39 L40,35 L50,45 L50,24 Z" />
+</vector>
